@@ -85,4 +85,3 @@ Pengembangan UI/UX aplikasi ini didasarkan pada prinsip-prinsip HCI:
 ## 📄 Lisensi
 Proyek ini dikembangkan untuk tujuan edukasi dan portofolio pengembangan aplikasi Android berbasis HCI.
 
-*Built with ❤️ by Antigravity & User*
