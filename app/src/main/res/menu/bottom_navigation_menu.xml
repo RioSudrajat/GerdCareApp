@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_home"
+        android:title="Beranda" />
+    <item
+        android:id="@+id/nav_education"
+        android:icon="@drawable/ic_book"
+        android:title="Edukasi" />
+    <item
+        android:id="@+id/nav_history"
+        android:icon="@drawable/ic_calendar_white"
+        android:title="Riwayat" />
+
+    <item
+        android:id="@+id/nav_reminders"
+        android:icon="@drawable/ic_bell"
+        android:title="Pengingat" />
+    <item
+        android:id="@+id/nav_tips"
+        android:icon="@drawable/ic_lightbulb"
+        android:title="Tips" />
+</menu>

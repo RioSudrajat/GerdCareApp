@@ -1,0 +1,74 @@
+<resources>
+    <string name="app_name">GerdMate</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <!-- Home Fragment -->
+    <string name="next_meal_label">Waktu Makan Berikutnya</string>
+    <string name="meal_breakfast">Sarapan</string>
+    <string name="countdown_placeholder">dalam 2 jam 30 menit</string>
+    <string name="all_reminders_done">Semua Jadwal Selesai</string>
+    <string name="all_reminders_done_desc">Anda telah menyelesaikan semua jadwal makan hari ini.</string>
+    <string name="setup_tomorrow">Atur Jadwal Besok</string>
+    <string name="stat_regular">Teratur</string>
+    <string name="stat_eating_habit">Pola Makan</string>
+    <string name="stat_on_time">Tepat</string>
+    <string name="stat_meal_time">Waktu Makan</string>
+    <string name="quick_access">Akses Cepat</string>
+    <string name="quick_access_education_title">Pelajari tentang GERD</string>
+    <string name="quick_access_education_desc">Pahami kondisi dan gejala</string>
+    <string name="quick_access_tips_title">Tips Keseharian</string>
+    <string name="quick_access_tips_desc">Cara mengelola GERD</string>
+    <string name="date_placeholder">Senin, 1 Jan 2024</string>
+    <string name="time_placeholder">00:00:00</string>
+    <string name="time_simple_placeholder">07:00</string>
+
+    <!-- Tips Fragment -->
+    <string name="tips_title">Tips Keseharian</string>
+    <string name="tips_subtitle">Panduan praktis untuk mengelola GERD</string>
+
+    <!-- Education Fragment -->
+    <string name="education_title">Edukasi GERD</string>
+    <string name="education_subtitle">Pelajari kondisi dan cara mengelolanya</string>
+
+    <!-- Reminders Fragment -->
+    <string name="reminders_title">Pengingat Waktu Makan</string>
+    <string name="reminders_subtitle">Atur jadwal makan teratur</string>
+    <string name="reminders_info_text">Makan secara teratur membantu mengontrol produksi asam lambung dan mengurangi gejala GERD.</string>
+    <string name="reminders_info_note">💡 Popup pengingat akan muncul otomatis saat waktu alarm tiba (dicek setiap 10 detik)</string>
+    <string name="btn_add_reminder">Tambah Pengingat</string>
+    <string name="empty_reminders">Belum ada pengingat</string>
+
+    <!-- Activity Main -->
+    <string name="app_title">GERD Care</string>
+    <string name="app_subtitle">Kelola GERD dengan Baik</string>
+
+    <!-- Dialog Add Reminder -->
+    <string name="dialog_label_name">Nama Waktu Makan</string>
+    <string name="dialog_hint_name">Contoh: Sarapan, Snack Pagi</string>
+    <string name="dialog_label_time">Waktu</string>
+    <string name="dialog_btn_change_time">Ubah</string>
+    <string name="dialog_time_placeholder">12:00</string>
+
+    <!-- Placeholders (Items) -->
+    <string name="bullet_symbol">•</string>
+    <string name="bullet_text_placeholder">Bullet text</string>
+    <string name="education_title_placeholder">Apa itu GERD?</string>
+    <string name="reminder_title_placeholder">Sarapan</string>
+    <string name="tip_title_placeholder">Pola Makan</string>
+    <string name="tip_count_placeholder">6 tips</string>
+    <string name="tip_header_placeholder">Header</string>
+    <string name="tip_item_placeholder">Tip item text</string>
+
+    <!-- Search -->
+    <string name="search_hint_tips">Cari tips...</string>
+    <string name="search_hint_education">Cari topik edukasi...</string>
+
+    <!-- Mood Tracker -->
+    <string name="how_do_you_feel">Bagaimana perasaanmu hari ini?</string>
+    <string name="symptom_logged">Kondisi tercatat!</string>
+
+    <!-- Water Tracker -->
+    <string name="water_tracker_title">Asupan Air</string>
+    <string name="glasses_goal">/ 8 Gelas</string>
+</resources>

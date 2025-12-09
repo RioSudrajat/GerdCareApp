@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="?attr/colorControlNormal">
+  <path
+      android:fillColor="@android:color/white"
+      android:pathData="M22,12l-4,-5l-9,17l-5.5,-16.5l-3.5,6.5"
+      android:strokeWidth="2"
+      android:strokeColor="#000000"/>
+  <!-- Using simple polyline for activity/heartbeat if stroke supported, else using filled path -->
+  <path
+    android:fillColor="@android:color/white"
+    android:pathData="M22,11h-3.17l-1.99,-5.34l-5.06,14.68l-3.58,-12.33l-5.2,14.99H3v-2h3.17l1.99,-5.34l5.06,-14.68l3.58,12.33l5.2,-14.99H21V11z" />
+</vector>
